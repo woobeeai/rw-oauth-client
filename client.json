@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/woobeeai/rw-oauth-client/master/client.json",
+  "client_id": "https://woobeeai.github.io/rw-oauth-client/client.json",
   "client_name": "rw-test-client",
   "redirect_uris": [
     "https://example.com/cb"
@@ -14,6 +14,6 @@
   "token_endpoint_auth_method": "private_key_jwt",
   "token_endpoint_auth_signing_alg": "ES256",
   "scope": "runtimewire.read",
-  "jwks_uri": "https://raw.githubusercontent.com/woobeeai/rw-oauth-client/master/jwks.json",
+  "jwks_uri": "https://woobeeai.github.io/rw-oauth-client/jwks.json",
   "client_uri": "https://github.com/woobeeai"
 }
