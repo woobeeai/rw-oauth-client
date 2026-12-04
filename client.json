@@ -1,5 +1,5 @@
 {
-  "client_id": "https://gist.githubusercontent.com/woobeeai/feb8aa113742a57c070c83f4aa6edbc5/raw/client_doc.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/woobeeai/rw-oauth-client@master/client.json",
   "client_name": "rw-test-client",
   "redirect_uris": [
     "https://example.com/cb"
