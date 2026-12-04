@@ -14,19 +14,6 @@
   "token_endpoint_auth_method": "private_key_jwt",
   "token_endpoint_auth_signing_alg": "ES256",
   "scope": "runtimewire.read",
-  "jwks": {
-    "keys": [
-      {
-        "kty": "EC",
-        "crv": "P-256",
-        "x": "LE-RMkeMjX-30HLKst-nPwzh_3DdQPXQYCpLw-XTGvw",
-        "y": "s2VcdjbgJ5NB1nNn1UJwnJNalwwhzO0ONCMt6dO2KWM",
-        "kid": "k1",
-        "alg": "ES256",
-        "use": "sig"
-      }
-    ]
-  },
-  "jwks_uri": "https://raw.githubusercontent.com/woobeeai/rw-oauth-client/master/client.json",
+  "jwks_uri": "https://raw.githubusercontent.com/woobeeai/rw-oauth-client/master/jwks.json",
   "client_uri": "https://github.com/woobeeai"
 }
