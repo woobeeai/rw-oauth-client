@@ -1,0 +1,30 @@
+{
+  "client_id": "https://gist.githubusercontent.com/woobeeai/feb8aa113742a57c070c83f4aa6edbc5/raw/client_doc.json",
+  "client_name": "rw-test-client",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_signing_alg": "ES256",
+  "scope": "runtimewire.read",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "LE-RMkeMjX-30HLKst-nPwzh_3DdQPXQYCpLw-XTGvw",
+        "y": "s2VcdjbgJ5NB1nNn1UJwnJNalwwhzO0ONCMt6dO2KWM",
+        "kid": "k1",
+        "alg": "ES256",
+        "use": "sig"
+      }
+    ]
+  }
+}
